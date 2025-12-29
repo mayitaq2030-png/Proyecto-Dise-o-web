@@ -1,0 +1,8 @@
+{
+  "name": "Mente Sana - Consultorio Psicológico",
+  "description": "Una plataforma integral de salud mental que conecta pacientes con especialistas en psicología y psiquiatría a través de una experiencia web moderna y empática.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
